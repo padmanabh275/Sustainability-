@@ -1,0 +1,16 @@
+{
+  "component_id": "ev_battery_pack",
+  "component_type": "nmc_811_battery_pack",
+  "recyclability_score": 55,
+  "modules": ["BMS module", "cooling plate", "cell module A", "cell module B", "enclosure"],
+  "fasteners": ["M6 bolts (x24)", "torx screws (x12)"],
+  "adhesives": ["structural adhesive (module bond)"],
+  "materials": [
+    {"element": "Lithium", "mass_kg": 4.2, "mass_pct": 8.5},
+    {"element": "Cobalt", "mass_kg": 2.1, "mass_pct": 4.2},
+    {"element": "Nickel", "mass_kg": 8.5, "mass_pct": 17.0},
+    {"element": "Aluminum", "mass_kg": 12.0, "mass_pct": 24.0},
+    {"element": "Copper", "mass_kg": 6.5, "mass_pct": 13.0},
+    {"element": "Plastics", "mass_kg": 16.7, "mass_pct": 33.3}
+  ]
+}

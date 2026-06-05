@@ -1,0 +1,121 @@
+{
+  "4": {
+    "photo_id": "4",
+    "condition": "critical",
+    "swelling_detected": true,
+    "corrosion_detected": false,
+    "casing_damage": true,
+    "safety_risk": "high",
+    "recommended_action": "recycle_immediately",
+    "confidence": 0.95,
+    "plain_summary": "The battery pack shows signs of swelling and casing damage. This poses a high safety risk and should not be reused.",
+    "findings": [
+      "Swelling is visible on the battery casing.",
+      "No corrosion is detected.",
+      "Casing damage is apparent with bulging."
+    ],
+    "source": "openai_vision"
+  },
+  "1": {
+    "photo_id": "1",
+    "condition": "healthy",
+    "swelling_detected": false,
+    "corrosion_detected": false,
+    "casing_damage": false,
+    "safety_risk": "low",
+    "recommended_action": "second_life",
+    "confidence": 0.95,
+    "plain_summary": "The battery pack appears to be in good condition with no visible damage. There are no signs of swelling or corrosion, and the casing and labels are intact.",
+    "findings": [
+      "No swelling detected.",
+      "No corrosion present.",
+      "Casing is intact without dents or cracks."
+    ],
+    "source": "openai_vision"
+  },
+  "upload:upload:5157010": {
+    "photo_id": "upload",
+    "condition": "unknown",
+    "swelling_detected": false,
+    "corrosion_detected": false,
+    "casing_damage": false,
+    "safety_risk": "low",
+    "recommended_action": "inspect_further",
+    "confidence": 0.0,
+    "plain_summary": "The provided image does not show a vehicle battery pack. It's a document related to telemedia services. Please provide a photo of the battery pack for evaluation.",
+    "findings": [
+      "The image is a document about telemedia services.",
+      "No battery or components related to a battery are visible.",
+      "Further inspection requires an appropriate image of a battery."
+    ],
+    "source": "openai_vision"
+  },
+  "upload:2:8552743": {
+    "photo_id": "2",
+    "condition": "worn",
+    "swelling_detected": false,
+    "corrosion_detected": false,
+    "casing_damage": false,
+    "safety_risk": "medium",
+    "recommended_action": "inspect_further",
+    "confidence": 0.8,
+    "plain_summary": "The battery pack looks worn with surface scratches and faded labels. There is no visible swelling, but a further inspection is advised.",
+    "findings": [
+      "No swelling detected.",
+      "Surface scratches present.",
+      "Labels are faded."
+    ],
+    "source": "openai_vision"
+  },
+  "2": {
+    "photo_id": "2",
+    "condition": "worn",
+    "swelling_detected": false,
+    "corrosion_detected": false,
+    "casing_damage": false,
+    "safety_risk": "medium",
+    "recommended_action": "inspect_further",
+    "confidence": 0.8,
+    "plain_summary": "The battery pack looks worn with surface scratches and faded labels. There is no visible swelling, but a further inspection is advised.",
+    "findings": [
+      "No swelling detected.",
+      "Surface scratches present.",
+      "Labels are faded."
+    ],
+    "source": "openai_vision"
+  },
+  "upload:3:98900": {
+    "photo_id": "3",
+    "condition": "damaged",
+    "swelling_detected": false,
+    "corrosion_detected": true,
+    "casing_damage": true,
+    "safety_risk": "high",
+    "recommended_action": "recycle_immediately",
+    "confidence": 0.9,
+    "plain_summary": "The battery pack shows signs of damage, including dents on the casing and corrosion. This poses a safety risk and immediate recycling is recommended.",
+    "findings": [
+      "Casing has visible dents.",
+      "Corrosion is present near terminals.",
+      "No swelling or bulging detected."
+    ],
+    "source": "openai_vision"
+  },
+  "3": {
+    "photo_id": "3",
+    "condition": "damaged",
+    "swelling_detected": false,
+    "corrosion_detected": true,
+    "casing_damage": true,
+    "safety_risk": "high",
+    "recommended_action": "recycle_immediately",
+    "confidence": 0.9,
+    "plain_summary": "The battery pack shows signs of damage, including dents on the casing and corrosion. This poses a safety risk and immediate recycling is recommended.",
+    "findings": [
+      "Casing has visible dents.",
+      "Corrosion is present near terminals.",
+      "No swelling or bulging detected."
+    ],
+    "source": "openai_vision"
+  }
+}

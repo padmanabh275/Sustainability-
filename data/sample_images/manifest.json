@@ -1,0 +1,32 @@
+{
+  "photos": [
+    {
+      "id": "1",
+      "file": "photo_1_healthy.jpg",
+      "label": "Clean pack \u2014 looks well maintained",
+      "linked_component": "synthetic_demo",
+      "expected_condition": "healthy"
+    },
+    {
+      "id": "2",
+      "file": "photo_2_worn.jpg",
+      "label": "Worn pack \u2014 scratches and faded labels",
+      "linked_component": "synthetic_demo",
+      "expected_condition": "worn"
+    },
+    {
+      "id": "3",
+      "file": "photo_3_damaged.jpg",
+      "label": "Damaged casing \u2014 dents and corrosion spots",
+      "linked_component": "nasa_b0005",
+      "expected_condition": "damaged"
+    },
+    {
+      "id": "4",
+      "file": "photo_4_swollen.jpg",
+      "label": "Swollen casing \u2014 safety concern",
+      "linked_component": "nasa_b0005",
+      "expected_condition": "critical"
+    }
+  ]
+}

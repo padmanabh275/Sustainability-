@@ -1,0 +1,34 @@
+{
+  "variants": [
+    {
+      "variant_id": "design_a",
+      "name": "Bonded Casing",
+      "description": "Structural adhesive + welded seams, mixed polymers",
+      "fasteners": 2,
+      "adhesives": 3,
+      "welded_joints": 4,
+      "mono_material": false,
+      "mixed_polymers": 3
+    },
+    {
+      "variant_id": "design_b",
+      "name": "Bolted Module",
+      "description": "Bolted module separation, single polymer casing",
+      "fasteners": 8,
+      "adhesives": 0,
+      "welded_joints": 1,
+      "mono_material": true,
+      "mixed_polymers": 0
+    },
+    {
+      "variant_id": "design_c",
+      "name": "Hybrid Joint",
+      "description": "Mix of bolts and one adhesive bond",
+      "fasteners": 5,
+      "adhesives": 1,
+      "welded_joints": 2,
+      "mono_material": false,
+      "mixed_polymers": 1
+    }
+  ]
+}
